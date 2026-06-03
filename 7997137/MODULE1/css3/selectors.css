@@ -1,0 +1,21 @@
+*{
+margin:0;
+padding:0;
+}
+
+h2{
+color:green;
+}
+
+#mainHeader{
+background:orange;
+}
+
+.eventCard{
+border:2px solid black;
+padding:10px;
+}
+
+h3,p{
+font-family:Arial;
+}

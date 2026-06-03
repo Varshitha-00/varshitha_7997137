@@ -1,0 +1,16 @@
+body{
+font-family:'Poppins',sans-serif;
+}
+
+h1{
+font-size:40px;
+font-weight:600;
+}
+
+.description{
+font-style:italic;
+text-align:center;
+text-transform:capitalize;
+letter-spacing:2px;
+line-height:30px;
+}

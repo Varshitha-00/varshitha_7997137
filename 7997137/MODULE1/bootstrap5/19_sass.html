@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Bootstrap Sass Customization</title>
+
+</head>
+
+<body>
+
+    <h2>Bootstrap 5 Customization with Sass</h2>
+
+    <h3>Exercise 19.1</h3>
+
+    <p>
+        Install Bootstrap using npm:
+    </p>
+
+    <pre>
+npm install bootstrap
+    </pre>
+
+    <p>
+        Install Sass:
+    </p>
+
+    <pre>
+npm install sass
+    </pre>
+
+    <h3>Exercise 19.2</h3>
+
+    <p>
+        Create a file named _variables.scss
+    </p>
+
+    <pre>
+$primary: green;
+$border-radius: 20px;
+    </pre>
+
+    <p>
+        Import Bootstrap in custom.scss
+    </p>
+
+    <pre>
+@import "variables";
+@import "../node_modules/bootstrap/scss/bootstrap";
+    </pre>
+
+    <p>
+        Compile Sass:
+    </p>
+
+    <pre>
+sass custom.scss custom.css
+    </pre>
+
+</body>
+</html>

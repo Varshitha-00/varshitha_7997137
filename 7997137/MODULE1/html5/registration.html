@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration Form</title>
+
+<style>
+
+form{
+width:450px;
+margin:auto;
+padding:20px;
+border:2px solid black;
+background:#dd7878;
+}
+
+input,select,textarea{
+width:100%;
+margin-top:5px;
+margin-bottom:10px;
+}
+
+</style>
+
+<script>
+
+function registerEvent(){
+document.getElementById("msg").value =
+"Registration Successful";
+}
+
+</script>
+
+</head>
+<body>
+
+<form>
+
+<h2>Event Registration</h2>
+
+Name:
+<input type="text"
+placeholder="Enter Name"
+required
+autofocus>
+
+Email:
+<input type="email"
+placeholder="Enter Email"
+required>
+
+Date:
+<input type="date"
+required>
+
+Event Type:
+<select required>
+<option>Sports</option>
+<option>Music</option>
+<option>dance</option>
+<option>food</option>
+<option>Workshop</option>
+</select>
+
+Message:
+<textarea placeholder="Enter Message"></textarea>
+
+<input type="button"
+value="Register"
+onclick="registerEvent()">
+
+<br><br>
+
+<output id="msg"></output>
+
+</form>
+
+</body>
+</html>
